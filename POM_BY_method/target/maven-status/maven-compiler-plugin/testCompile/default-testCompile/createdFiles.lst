@@ -1,0 +1,5 @@
+com\pages\DashboardPage.class
+com\pages\LoginPage.class
+com\tests\LoginTest.class
+com\tests\DashboardTest.class
+com\tests\BaseTest.class
